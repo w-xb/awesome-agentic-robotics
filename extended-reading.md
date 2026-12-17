@@ -144,6 +144,7 @@ These adjacent works study self-evolution at narrower layers or provide useful d
 
 ## Benchmarks, Simulators, and Datasets
 
+- \[2026.11] Elastra: A Simulation Framework for Elastic Bodies [paper](https://arxiv.org/abs/2611.15112) [code](https://github.com/WhymustIhaveaname/elastra)
 - \[2025.10] NaviTrace: Evaluating Embodied Navigation of Vision-Language Models [paper](https://arxiv.org/abs/2510.06757)
 - \[2024.6] RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots [paper](https://arxiv.org/abs/2406.02523)
 - \[2023.8] BridgeData V2: A Dataset for Robot Learning at Scale [paper](https://arxiv.org/abs/2308.12952)
